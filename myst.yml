@@ -6,9 +6,16 @@ project:
   toc:
     - file: intro.md
     - file: getting_started.md
-    - file: hp1.ipynb
-    - file: dynamic_programming_lecture_egm_stochastic.ipynb
-    - file: solow_slides.md
+    - file: schedule.md
+    - file: assignments.md
+    - file: syllabus.md
+    # BEGIN NOTEBOOKS (managed by post_week.py)
+    # END NOTEBOOKS
+    - title: Extras
+      children:
+        - file: hp1.ipynb
+        - file: dynamic_programming_lecture_egm_stochastic.ipynb
+        - file: solow_slides.md
 
 site:
   template: book-theme
