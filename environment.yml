@@ -1,0 +1,23 @@
+# Econ 204 Python environment
+# Create it with:   conda env create -f environment.yml
+# Update it with:   conda env update -f environment.yml --prune
+# Use it with:      conda activate econ204
+name: econ204
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # core numerical stack (all the lecture notebooks)
+  - numpy
+  - scipy
+  - matplotlib
+  # notebooks
+  - jupyterlab
+  - ipykernel
+  # data work (HP filter / data notebooks)
+  - pandas
+  - statsmodels
+  - pandas-datareader
+  - requests
+  - beautifulsoup4
+  - tabulate

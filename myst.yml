@@ -5,6 +5,7 @@ project:
   title: Econ 204
   toc:
     - file: intro.md
+    - file: getting_started.md
     - file: hp1.ipynb
     - file: dynamic_programming_lecture_egm_stochastic.ipynb
     - file: solow_slides.md
