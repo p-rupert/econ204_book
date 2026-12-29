@@ -11,7 +11,7 @@ By the end of the quarter you should be able to write down a dynamic problem, so
 
 ## Class meetings
 
-Tuesday and Thursday, 9:30–10:45 am. Room: TBA.
+Tuesday and Thursday, 9:30–10:45 am, North Hall 2111.
 
 Weeks 9–10 (heterogeneous agents) are taught by Simon Margolin.
 
