@@ -31,7 +31,7 @@ You will install three things: **Miniforge** (Python and the conda package manag
 
 ### Step 1: Install Miniforge
 
-Miniforge is a free, minimal Python distribution that installs packages from conda-forge. If you already have Anaconda or Miniconda and it works, you can skip to Step 3.
+Miniforge is a free, minimal Python distribution that installs packages from conda-forge. If you already have Anaconda or Miniconda and it works, you can skip to Step 3. If you would rather not use Terminal for the install, you can instead download the graphical [Anaconda Distribution](https://www.anaconda.com/download) installer, run it with the default options, and then skip to Step 2; Step 3 works the same way with Anaconda. On Windows, use **Anaconda Prompt** wherever this page says Miniforge Prompt.
 
 **Mac.** Open **Terminal** (Applications → Utilities) and run these two lines:
 
