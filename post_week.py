@@ -73,7 +73,11 @@ def copy(src_dir, name, dest_dir):
     if not src.exists():
         raise SystemExit(f"missing in econ204b: {src}")
     dest_dir.mkdir(exist_ok=True)
-    shutil.copy2(src, dest_dir / name)
+    dest = dest_dir / name
+    if dest.exists():
+        dest.chmod(0o644)          # an earlier copy may be read-only
+    shutil.copyfile(src, dest)     # copy contents only, not the source's permissions
+    dest.chmod(0o644)
     print(f"  copied {name}")
 
 
