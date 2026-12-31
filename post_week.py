@@ -23,22 +23,22 @@ WEEKS = [
          desc="The template, cake eating, sequence vs. recursive problems, contraction mappings.",
          readings=["LS chapter 3; SLP chapters 3 and 4",
                    "Stachurski, *Economic Dynamics*, pp. 1–14; Krueger notes, pp. 1–24"],
-         slides="week01_why_dp.pdf", nb="week01_cake_eating.ipynb", ps="ps01.pdf", due="Tue, Jan 12"),
+         slides="week01_why_dp.pdf", nb="week01_cake_eating.ipynb", ps="ps01.pdf", due="Sun, Jan 10"),
     dict(n=2, dates="Jan 12, 14", topic="From theory to the computer",
          desc="Grids and arrays, one Bellman step by hand and in code, linear vs. cubic interpolation.",
          readings=["LS chapter 4",
                    "Judd (1998), chapters 6 (approximation) and 12 (numerical dynamic programming)"],
-         slides="week02_theory_to_computer.pdf", nb="week02_theory_to_computer.ipynb", ps="ps02.pdf", due="Tue, Jan 19"),
+         slides="week02_theory_to_computer.pdf", nb="week02_theory_to_computer.ipynb", ps="ps02.pdf", due="Sun, Jan 17"),
     dict(n=3, dates="Jan 19, 21", topic="Finite horizons and uncertainty",
          desc="Inventories, Markov chains, stochastic growth.",
          readings=["LS chapter 2; SLP chapters 8 and 9",
                    "Scarf (1960), The optimality of (S, s) policies in the dynamic inventory problem"],
-         slides="week03_finite_horizon_markov.pdf", nb="week03_markov.ipynb", ps="ps03.pdf", due="Tue, Jan 26"),
+         slides="week03_finite_horizon_markov.pdf", nb="week03_markov.ipynb", ps="ps03.pdf", due="Sun, Jan 24"),
     dict(n=4, dates="Jan 26, 28", topic="Computation I",
          desc="Value function iteration at realistic β, two kinds of error, Howard's improvement.",
          readings=["Howard (1960), *Dynamic Programming and Markov Processes*",
                    "Aruoba, Fernández-Villaverde and Rubio-Ramírez (2006), Comparing solution methods for dynamic equilibrium economies, *JEDC*"],
-         slides="week04_computation.pdf", nb="week04_computation.ipynb", ps="ps04.pdf", due="Tue, Feb 2"),
+         slides="week04_computation.pdf", nb="week04_computation.ipynb", ps="ps04.pdf", due="Sun, Jan 31"),
     dict(n=5, dates="Feb 2, 4", topic="Review and midterm",
          desc="Review on Tuesday. **Midterm** in class on Thursday, February 4: closed book, calculator allowed, covers weeks 1–4.",
          readings=[], slides="week05_review.pdf", nb=None, ps=None, due=None),
@@ -49,7 +49,7 @@ WEEKS = [
                    "Kopecky and Suen (2010), Finite state Markov-chain approximations to highly persistent processes, *RED*",
                    "Carroll (2006), The method of endogenous gridpoints for solving dynamic stochastic optimization problems, *Economics Letters*",
                    "Santos (2000), Accuracy of numerical solutions using the Euler equation residuals, *Econometrica*"],
-         slides="week06_stochastic_growth.pdf", nb="week06_stochastic_growth.ipynb", ps="ps06.pdf", due="Tue, Feb 16"),
+         slides="week06_stochastic_growth.pdf", nb="week06_stochastic_growth.ipynb", ps="ps06.pdf", due="Sun, Feb 14"),
     dict(n=7, dates="Feb 16, 18", topic="Business cycles with a labor choice",
          desc="Indivisible labor, the HP filter, shooting vs. dynamic programming.",
          readings=["Kydland and Prescott (1982), Time to build and aggregate fluctuations, *Econometrica*",
@@ -59,12 +59,12 @@ WEEKS = [
                    "Gomme and Rupert (2007), Theory, measurement and calibration of macroeconomic models, *JME*",
                    "Hodrick and Prescott (1997), Postwar U.S. business cycles, *JMCB*",
                    "Hamilton (2018), Why you should never use the Hodrick-Prescott filter, *REStat*"],
-         slides="week07_rbc_labor.pdf", nb="week07_rbc_labor.ipynb", ps="ps07.pdf", due="Tue, Feb 23"),
+         slides="week07_rbc_labor.pdf", nb="week07_rbc_labor.ipynb", ps="ps07.pdf", due="Sun, Feb 21"),
     dict(n=8, dates="Feb 23, 25", topic="Discrete choice",
          desc="Rust's bus engines and estimation, marriage and divorce.",
          readings=["Rust (1987), Optimal replacement of GMC bus engines, *Econometrica*",
                    "Mortensen (1988), Matching: finding a partner for life or otherwise, *AJS*"],
-         slides="week08_discrete_choice.pdf", nb="week08_discrete_choice.ipynb", ps="ps08.pdf", due="Tue, Mar 2"),
+         slides="week08_discrete_choice.pdf", nb="week08_discrete_choice.ipynb", ps="ps08.pdf", due="Sun, Feb 28"),
 ]
 
 
@@ -135,8 +135,8 @@ def build_schedule():
 
 def build_assignments():
     s = ["---", "title: Assignments and Exams", "short_title: Assignments", "---", "",
-         "Each problem set is due **at the start of class on the Tuesday after the week it covers**. "
-         "Submit on Canvas.", "",
+         "Each problem set is due **on Canvas by 11:59 pm on the Sunday at the end of the week it covers**. "
+         "Solutions are posted on Canvas the next day.", "",
          "| Assignment | Covers | Due |", "|---|---|---|"]
     for w in WEEKS:
         if w["ps"]:
@@ -148,7 +148,7 @@ def build_assignments():
             s.append("| **Midterm:** in class, closed book, calculator allowed | Weeks 1–4 | **Thu, Feb 4** |")
     s += ["| **Final exam:** 8:00–11:00 am | Cumulative | **Tue, Mar 16** |", "",
           "## Handing in problem sets", "",
-          "- Write your answers in LaTeX and attach your code.",
+          "- Submit on Canvas: a PDF written in LaTeX, plus your code.",
           "- Problem sets are not graded for correctness, but they must be turned in.",
           "- Working in groups is encouraged. Write up your own answers.", "",
           "## Exams", "",

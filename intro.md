@@ -28,7 +28,7 @@ Weeks 9–10 (heterogeneous agents) are taught by Simon Margolin.
 
 ## Key dates
 
-- **Problem sets:** due at the start of class on the Tuesday after the week they cover. See [Assignments](assignments.md).
+- **Problem sets:** due on Canvas by 11:59 pm on the Sunday at the end of the week they cover. See [Assignments](assignments.md).
 - **Midterm:** Thursday, February 4, in class. Covers weeks 1–4.
 - **Final exam:** Tuesday, March 16, 8:00–11:00 am. Cumulative.
 
